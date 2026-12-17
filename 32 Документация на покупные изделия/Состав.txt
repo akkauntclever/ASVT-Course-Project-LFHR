@@ -1,0 +1,29 @@
+Документация на покупные изделия терминала LFHR-T (ЛФХР.466000.001) и платы контроллера (ЛФХР.468332.001)
+Имя файла — позиционное обозначение, изготовитель и артикул по перечню элементов ЛФХР.468332.001ПЭ.
+
+Плата контроллера
+  A2      Luckfox Pico Max: схема модуля, расположение элементов; СнК Rockchip RV1106 — паспорт V1.7
+  C1      Lelon VZH102M1ATR-1010 (серия VZH)
+  C2      Samsung CL21A106KOQNNNE
+  C3      YAGEO CC0603KRX7R9BB104
+  C4, C5  YAGEO CC0603KRX7R7BB105
+  DA1     Microchip MCP1703AT-3302E/MB (MCP1703A, DS20005122B)
+  FU1     Littelfuse 046802.5NRHF (серия 468)
+  HL1     Würth Elektronik 155124RS73200 (WL-SMSW, красный)
+  HL2     Würth Elektronik 155124YS73200 (WL-SMSW, жёлтый)
+  HL3     Würth Elektronik 155124VS73200 (WL-SMSW, зелёный)
+  R1–R9   YAGEO RC0603 (серия RC_L)
+  SA1     E-Switch 500ASSP1M6QE (чертёж T551101 ред. D)
+  VD1     MDD SMAJ5.0A (паспорт серии SMAJ5.0A — SMAJ440CA)
+  VD2     MDD SS34 (паспорт серии SS32 — SS3200)
+  VT1, VT2 AOS AO3400A
+  XP1, XP2 JST B2B-PH-SM4-TB (серия PH)
+  XS1     GCT USB4125-GF-A-0190
+
+Покупные изделия терминала без паспорта изготовителя (данные — на страницах изделий):
+  поз. 7   Втулка резьбовая 1/4"-20 Bambu Lab AB029 — https://eu.store.bambulab.com/products/1-4-8x8-brass-knurled-heat-insert-nut-10pcs
+  поз. 8   Втулка резьбовая M3 ruthex RX-M3x5.7 — https://www.ruthex.de
+  поз. 9   Модуль камеры SC3336 (Luckfox) — https://www.luckfox.com/EN-SC3336-3MP-Camera-B
+  поз. 10  ИК-фонарь 850 нм — https://aliexpress.ru/item/32813112192.html
+  поз. 11  Кабель питания фонаря (колодка JST PHR-2, контакты SPH-002T-P0.5S) — серия PH, см. XP1_XP2_JST_PH_series_catalog.pdf
+  поз. 4–6 Винты и шайбы — ГОСТ 17473-80, ГОСТ 10621-80, ГОСТ 11371-78
